@@ -1,10 +1,10 @@
-# Unity Setup
+# Unity
 1. Download the [Unity Hub](https://unity.com/download)
 2. Sign in or create an account
 3. Download Unity 2022.3.8f1 from the [Unity download archive](https://unity.com/releases/editor/archive)
 4. Create a new project with editor version 2022.3.8f1, with the "3D (Built-in Render Pipeline)" template
 
-# Visual Studio Setup
+# Visual Studio
 1. Download and install [Visual Studio](https://visualstudio.microsoft.com/vs/) community 2022
    * During setup, install the ".NET desktop development" workload.
 2. Download the latest [.NET SDK](https://dotnet.microsoft.com/en-us/download)
