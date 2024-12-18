@@ -18,4 +18,4 @@ UnityExplorer.BepInEx6.Unity.Mono.zip" and put the "sinai-dev-UnityExplorer" fol
 
 # UABEAvalonia (Optional)
 This is only necessary if you want to extract and modify base game assets.
-1. Download [UABEA](https://github.com/nesrak1/UABEA/releases/tag/v8)
+1. Download and extract [UABEA](https://github.com/nesrak1/UABEA/releases/tag/v8)
