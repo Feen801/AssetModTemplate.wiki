@@ -6,7 +6,7 @@
 
 # Visual Studio
 1. Download and install [Visual Studio](https://visualstudio.microsoft.com/vs/) community 2022
-   * During setup, install the ".NET desktop development" workload.
+   * During setup, install the ".NET desktop development" workload
 2. Download the latest [.NET SDK](https://dotnet.microsoft.com/en-us/download)
 3. Run Visual Studio and choose "Clone a repository" to create a new project.
    * Use "https://github.com/Feen801/AssetModTemplate.git" as the repository location.
@@ -18,5 +18,5 @@
 UnityExplorer.BepInEx6.Unity.Mono.zip" and put the "sinai-dev-UnityExplorer" folder in "BepInEx/plugins"
 
 # UABEAvalonia (Optional)
-This is only necessary if you want to extract and modify base game assets.
+**This is only necessary if you want to extract and modify base game assets.**
 1. Download and extract [UABEA](https://github.com/nesrak1/UABEA/releases/tag/v8)
