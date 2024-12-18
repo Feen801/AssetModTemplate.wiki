@@ -1,0 +1,1 @@
+Any 3D asset or texture that can be imported into the Unity project can work, but you can find obtain existing assets for characters from models on [VRoid Hub](https://hub.vroid.com/en?lang=en)
