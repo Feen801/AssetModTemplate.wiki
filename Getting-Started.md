@@ -8,8 +8,8 @@
 1. Download and install [Visual Studio](https://visualstudio.microsoft.com/vs/) community 2022
    * During setup, install the ".NET desktop development" workload
 2. Download the latest [.NET SDK](https://dotnet.microsoft.com/en-us/download)
-3. Run Visual Studio and choose "Clone a repository" to create a new project.
-   * Use "https://github.com/Feen801/AssetModTemplate.git" as the repository location.
+3. Run Visual Studio and choose "Clone a repository" to create a new project
+   * Use "https://github.com/Feen801/AssetModTemplate.git" as the repository location
 4. Once the project loads, you should be able to run Build->Build Solution without getting any errors
 
 # BepInEx and UnityExplorer
