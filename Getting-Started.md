@@ -10,6 +10,7 @@
 2. Download the latest [.NET SDK](https://dotnet.microsoft.com/en-us/download)
 3. Run Visual Studio and choose "Clone a repository" to create a new project.
    * Use "https://github.com/Feen801/AssetModTemplate.git" as the repository location.
+4. Once the project loads, you should be able to run Build->Build Solution without getting any errors
 
 # BepInEx and UnityExplorer
 1. Install [BepInEx](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_mono.html) into Virtual Succubus
