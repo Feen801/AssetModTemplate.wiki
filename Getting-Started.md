@@ -14,8 +14,7 @@
 
 # BepInEx and UnityExplorer
 1. Install [BepInEx](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_mono.html) into Virtual Succubus
-2. Download [UnityExplorer](https://github.com/yukieiji/UnityExplorer/releases/tag/v4.12.2) "
-UnityExplorer.BepInEx6.Unity.Mono.zip" and put the "sinai-dev-UnityExplorer" folder in "BepInEx/plugins"
+2. Download [UnityExplorer](https://github.com/yukieiji/UnityExplorer/releases/tag/v4.12.2) "UnityExplorer.BepInEx6.Unity.Mono.zip" and put the "sinai-dev-UnityExplorer" folder in "BepInEx/plugins"
 
 # UABEAvalonia (Optional)
 **This is only necessary if you want to extract and modify base game assets.**
