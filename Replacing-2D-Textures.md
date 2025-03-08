@@ -28,7 +28,7 @@ If you did not import a VRM model, you can modify the eye texture from the base 
 I use [GIMP](https://www.gimp.org/downloads/) to edit the textures. "Colors -> Color Balance" is the easiest way to quickly change the eye color. Once you are done with it, drag it into your asset Unity project and assign it an assetbundle.
 # Example 2: Skin Color
 
-You can change the color of many in game assets without needing to extract them. I've included code to change skin and nail color in the project. If you want to change something else:
+You can change the color of many in game assets without needing to extract them. I've included code int Plugin.cs to change skin and nail color in the project. If you want to change something else:
 * Find the object you want to change the color of using UnityExplorer.
 * Open the SkinnedMeshRenderer attached to that object.
 * Look it its "materials" parameter, and find the material.
