@@ -12,5 +12,7 @@ Adding a prefab to an AssetBundle:
 
 Built AssetBundles will be placed in Assets/AssetBundles in your project. Drag your AssetBundle (NOT the .manifest one) into "VSXXRX PCFULL\Virtual Succubus_Data\StreamingAssets". If the "StreamingAssets" folder does not exist, create it.
 
-In the project code, the Assets/Assets.cs file shows how to load assets from an AssetBundle. Change the strings to match the names you gave your prefabs.
-![image](https://github.com/user-attachments/assets/e32370db-1a93-4538-ad9d-664b811748b5)
+In the project code, the Assets/Assets.cs file shows how to load assets from an AssetBundle. Change the strings to match the names you gave your prefabs and AssetBundle.
+
+![image](https://github.com/user-attachments/assets/4b08c2d7-8672-41b8-b8ee-716f998ea7a7)
+
