@@ -2,7 +2,7 @@
 1. Download the [Unity Hub](https://unity.com/download)
 2. Sign in or create an account
 3. Download Unity 2022.3.8f1 from the [Unity download archive](https://unity.com/releases/editor/archive)
-4. Create a new project with editor version 2022.3.8f1, with the "3D (Built-in Render Pipeline)" template
+4. Create a new project with editor version 2022.3.8f1, with the "3D (Built-in Render Pipeline)" template. This project is where you will edit and package custom assets.
 
 ### AssetBundles
 [Read how to setup, create, and use assetbundles here](https://github.com/Feen801/AssetModTemplate/wiki/Creating-an-AssetBundle)
