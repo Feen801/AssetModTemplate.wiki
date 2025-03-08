@@ -13,7 +13,7 @@ If you replace the eye texture, you may also want to change the eye glow that oc
 Look for the "CUSTOM_GLOW" flag and the "CUSTOM_GLOW_COLOR" color in the plugin.cs file. By default it is disabled, but if enabled, the color is fully transparent resulting in no glow.
 
 ## Eye texture
-If you have imported a VRM model, you can find its eye texture in its "###...###.Textures" folder.
+If you have imported a VRM model, you can find its eye texture in its "[probabalyalongnumber].Textures" folder.
 
 ![image](https://github.com/user-attachments/assets/44b380b9-5601-48af-9ea9-c50560aa6fd8)
 
