@@ -12,7 +12,8 @@
    * Use "https://github.com/Feen801/AssetModTemplate.git" as the repository location
 4. Once the project loads, you should be able to run Build->Build Solution without getting any errors
 
-# BepInEx and UnityExplorer (Optional, but very useful)
+# BepInEx and UnityExplorer (Optional)
+**This is only necessary for helping reposition 3D objects, but is also useful for debugging.**
 1. Install [BepInEx](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_mono.html) into Virtual Succubus
 2. Download [UnityExplorer](https://github.com/yukieiji/UnityExplorer/releases/tag/v4.12.2) "UnityExplorer.BepInEx6.Unity.Mono.zip" and put the "sinai-dev-UnityExplorer" folder in "BepInEx/plugins"
 
