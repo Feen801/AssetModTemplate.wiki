@@ -9,7 +9,7 @@ Import a VRM model using the VRM0 tab in the toolbar, then drag it into your sce
 
 ![image](https://github.com/user-attachments/assets/fce56190-8af8-4887-935b-ceb09a6f4858)
 
-Drag the hair back into your assets. This will create a hair prefab. Assign it an assetbundle.
+Drag the hair back into your assets. This will create a hair prefab. Assign it an assetbundle. Make sure it is on layer 11.
 
 It is very likely that the hair will not be correctly positioned the first time you load it in game.
 If it is incorrect, use UnityExplorer to adjust the position of the hair until it looks correct, then copy those position values into the project code.
@@ -39,7 +39,7 @@ Once you find something you like, add it to your account and then add it to your
 After using the imported prefabs to build something usable, I will save it as a new prefab into my assets. If you used a prebuilt scene, you can probably use that prefab directly.
 ![image](https://github.com/user-attachments/assets/8236e8ae-d3f4-42de-84e7-01111b92da8a)
 
-Now assign it an assetbundle.
+Now assign it an assetbundle. Make sure it is on layer 11.
 
 It is very likely that the background will not be correctly positioned the first time you load it in game.
 If it is incorrect, use UnityExplorer to adjust the position of the background until it looks correct, then copy those position values into the project code.
