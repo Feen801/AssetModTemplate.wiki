@@ -16,6 +16,6 @@
 1. Install [BepInEx](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_mono.html) into Virtual Succubus
 2. Download [UnityExplorer](https://github.com/yukieiji/UnityExplorer/releases/tag/v4.12.2) "UnityExplorer.BepInEx6.Unity.Mono.zip" and put the "sinai-dev-UnityExplorer" folder in "BepInEx/plugins"
 
-# UABEAvalonia (Optional)
+# AssetStudio (Optional)
 **This is only necessary if you want to extract and modify base game assets.**
-1. Download and extract [UABEA](https://github.com/nesrak1/UABEA/releases/tag/v8)
+1. Download and extract [AssetStudio](https://github.com/zhangjiequan/AssetStudio)
