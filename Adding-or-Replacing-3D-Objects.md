@@ -1,5 +1,6 @@
 # Important!!!
 To ensure your assets actually render in game, you will need to create a new layer for "World" on layer 11, and set the final prefab asset to use it (once you have created the prefab). If you are asked if you want to set the layer for all children as well, choose yes.
+
 ![image](https://github.com/user-attachments/assets/37b54ba7-75de-4c62-8204-82af4f16a910)
 ![image](https://github.com/user-attachments/assets/a57f9fac-797e-4195-8c16-56e5e0b3e641)
 
@@ -7,6 +8,21 @@ To ensure your assets actually render in game, you will need to create a new lay
 Import a VRM model using the VRM0 tab in the toolbar, then drag it into your scene. You can find the hair model here:
 
 ![image](https://github.com/user-attachments/assets/fce56190-8af8-4887-935b-ceb09a6f4858)
+
+Drag the hair back into your assets. This will create a hair prefab. Assign it an assetbundle.
+
+It is very likely that the hair will not be correctly positioned the first time you load it in game.
+If it is incorrect, use UnityExplorer to adjust the position of the hair until it looks correct, then copy those position values into the project code.
+* Navigate to "Root/SceneContainer/Standing/SceneAnimations/Standing_Position/SuccuPosition/GirlCharacter/Root/J_Bip_C_Hips/J_Bip_C_Spine/J_Bip_C_Chest/J_Bip_C_UpperChest/J_Bip_C_Neck/J_Bip_C_Head/" in the SessionScene.
+
+![image](https://github.com/user-attachments/assets/ab5dd5d6-abed-4bbf-9370-b44cba808784)
+* Adjust the transform of the hair until it is correctly positioned. Use local position, not position.
+
+![image](https://github.com/user-attachments/assets/70aaad6e-73a5-4fbc-a1d8-f2bf2b9f1f84)
+* Put the relevant changes in the project code
+
+![image](https://github.com/user-attachments/assets/e0172b29-f95b-4057-96ab-70a6a0ed55ff)
+
 ## Correcting Location
 
 # Example 2: Background
@@ -22,5 +38,9 @@ Once you find something you like, add it to your account and then add it to your
 
 After using the imported prefabs to build something usable, I will save it as a new prefab into my assets. If you used a prebuilt scene, you can probably use that prefab directly.
 ![image](https://github.com/user-attachments/assets/8236e8ae-d3f4-42de-84e7-01111b92da8a)
-Now set the asset bundle to your asset bundle.
-![image](https://github.com/user-attachments/assets/2dd41f26-e791-469e-a126-22d2ba57ed22)
+
+Now assign it an assetbundle.
+
+It is very likely that the background will not be correctly positioned the first time you load it in game.
+If it is incorrect, use UnityExplorer to adjust the position of the background until it looks correct, then copy those position values into the project code.
+Navigate to "Root/[yourbackgroundobject]" to find the background object. Asjust it the same way you adjusted hair.
