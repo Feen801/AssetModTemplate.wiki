@@ -25,5 +25,5 @@ Take a look at [Building your Mod](https://github.com/Feen801/AssetModTemplate/w
 **This is only necessary if you want to extract and modify base game assets.**
 1. Download and extract [AssetStudio](https://github.com/zhangjiequan/AssetStudio)
 
-# Finding Assets
-[Finding Assets](https://github.com/Feen801/AssetModTemplate/wiki/Finding-and-Importing-Assets)
+# Obtaining Assets
+[Obtaining Assets](https://github.com/Feen801/AssetModTemplate/wiki/Finding-and-Importing-Assets)
