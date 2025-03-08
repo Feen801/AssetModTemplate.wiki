@@ -1,1 +1,0 @@
-Sometimes you want to modify an existing game asset (e.g. change the skin texture) rather than replace it with something new. To do that, you must first extract the asset from the base game.
