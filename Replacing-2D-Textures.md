@@ -25,18 +25,17 @@ If you did not import a VRM model, you can modify the eye texture from the base 
 * Export -> Selected Assets
 * The eye png file will now be in a folder called "Texture2D"
 
-I use [GIMP](https://www.gimp.org/downloads/) to edit the textures. "Colors -> Color Balance" is the easiest way to quickly change the eye color.
+I use [GIMP](https://www.gimp.org/downloads/) to edit the textures. "Colors -> Color Balance" is the easiest way to quickly change the eye color. Once you are done with it, drag it into your asset Unity project and assign it an assetbundle.
 # Example 2: Skin Color
 
-To change the skin texture, you will need to extract the existing one from the game and edit it in an image editor. If you haven't downloaded AssetStudio, you'll need to now. I have not tried to use a skin texture from a VRM model, but that may also work.
-
-NOTE: You _might_ be able to get away with just changing the color values of the texture object, but it likely won't look very good.
-
+You can change the color of many in game assets without needing to extract them. I've included code to change skin and nail color in the project. If you want to change something else:
+* Find the object you want to change the color of using UnityExplorer.
+* Open the SkinnedMeshRenderer attached to that object.
+* Look it its "materials" parameter, and find the material.
+* Open the material and look at the shader parameter.
 * Run AssetStudioGUI.exe
 * File -> Load File, VSXXRX PCFULL\Virtual Succubus_Data\level1
-* Switch to the "Asset List" tab.
-* Search for "DarkRedBaseSkinSprite"
-* Export -> Selected Assets
-* The red skin png file will now be in a folder called "Texture2D"
-
-I use [GIMP](https://www.gimp.org/downloads/) to edit the textures. "Colors -> Color Balance" and "Colors -> Hue-Chroma" are the easiest way to quickly change the skin color.
+* Search for the name of the shader you found in the material
+* In the shader text, look for properties that relate to textures or colors.
+![image](https://github.com/user-attachments/assets/2058d8ae-be1b-4c25-afa6-70b3c054f37c)
+* These property names are the names you give to Material.SetColor and Material.SetTexture. See the project code for example usages.
