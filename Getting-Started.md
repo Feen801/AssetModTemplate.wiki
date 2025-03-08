@@ -33,3 +33,6 @@ You need to install a [UniVRM](https://github.com/vrm-c/UniVRM/releases), a Unit
 
 ### Other Assets
 You can get other assets from the [Unity asset store](https://assetstore.unity.com). Most cost money, but there is plenty of free stuff. Check if any asset you choose has compatibility with the "Built-in" render pipeline. If not, it may still be possible to use it, but you will need to make some changes.
+
+# Making the Mod
+Look through the Plugin.cs file in the project, and read the guides for [3D objects](https://github.com/Feen801/AssetModTemplate/wiki/Adding-or-Replacing-3D-Objects) and [2D textures](https://github.com/Feen801/AssetModTemplate/wiki/Replacing-2D-Textures)
