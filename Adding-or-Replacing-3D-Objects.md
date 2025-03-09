@@ -10,7 +10,7 @@ Import a VRM model using the VRM0 tab in the toolbar, then drag it into your sce
 ![image](https://github.com/user-attachments/assets/fce56190-8af8-4887-935b-ceb09a6f4858)
 
 Drag the hair back into your assets. This will create a hair prefab. Assign it an assetbundle. Make sure it is on layer 11.
-
+## Correcting Location
 It is very likely that the hair will not be correctly positioned the first time you load it in game.
 If it is incorrect, use UnityExplorer to adjust the position of the hair until it looks correct, then copy those position values into the project code.
 * Navigate to "Root/SceneContainer/Standing/SceneAnimations/Standing_Position/SuccuPosition/GirlCharacter/Root/J_Bip_C_Hips/J_Bip_C_Spine/J_Bip_C_Chest/J_Bip_C_UpperChest/J_Bip_C_Neck/J_Bip_C_Head/" in the SessionScene.
@@ -22,8 +22,6 @@ If it is incorrect, use UnityExplorer to adjust the position of the hair until i
 * Put the relevant changes in the project code
 
 ![image](https://github.com/user-attachments/assets/e0172b29-f95b-4057-96ab-70a6a0ed55ff)
-
-## Correcting Location
 
 # Example 2: Background
 I used [this modular prison pack](https://assetstore.unity.com/packages/3d/environments/dungeons/modular-prison-asset-pack-232410) to build my scene. It wasn't compatible out of the box with the Built-in render pipeline, so I had to replace some of the materials and [find a different fire effect](https://assetstore.unity.com/packages/vfx/particles/fire-explosions/procedural-fire-141496) for the torches. You will probably have an easier time if you choose a ready made scene (instead of modular assets) and find something compatible with the Built-in render pipeline, especially if you don't have experience with Unity.
